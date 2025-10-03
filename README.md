@@ -1,1 +1,1 @@
-# shopify-website
+# squarespace-website
